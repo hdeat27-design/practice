@@ -275,3 +275,5 @@ output_file("canada_health_facility_density_map.html")
 
 # Save the density plot to an HTML file
 save(p_density)
+file:///C:/Users/yohda/Downloads/canada_health_facilities_map%20(1).html
+
